@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Japarcio</title>
+  <link rel="stylesheet" href="./estilos/estiloDesktop.css">
+  <link rel="stylesheet" href="./estilos/encabezado.css">
+  <link rel="stylesheet" href="./estilos/piedepagina.css">
+</head>
+<body>
+
+  <header>
+    <h1>Jeremias Aparicio</h1>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="#sobre mi">Sobre mi</a>
+      <a href="#libros">Mis libros favoritos</a>
+      <a href="#peliculas">Películas favoritas</a>
+      <a href="#canciones">Canciones favoritas</a>
+      <a href="#multimedia">Multimedia</a>
+      <a href="curriculo.html">Curiculo</a>
+      <a href="tema.html">Tema Libre</a>
+    </nav>
+    <hr>
+  </header>
+
+  <main>
+    <!-- === PERFIL EN 2 COLUMNAS FULL-WIDTH === -->
+    <section class="perfil-2col full-bleed" aria-label="Perfil y resumen">
+
+      <!-- Columna izquierda: Sobre mí -->
+      <section id="sobre mi" class="card about">
+        <h2>Sobre mí</h2>
+
+        <div class="about-grid">
+          <figure>
+            <img src="Fotos/japaricio.jpg" alt="Foto de Jeremías Aparicio">
+            <figcaption>Foto Jeremias Aparicio.</figcaption>
+          </figure>
+
+          <div>
+            <p>Mi nombre es Jeremías Aparicio, tengo 22 años, soy estudiante de segundo semestre, Tercer año, en la carrera Ingeniería de Software.</p>
+            <p>Soy alguien que vive de acuerdo con trabajar las virtudes estoicas, en busca de la sabiduría practica requerida para navegar por el mundo.</p>
+            <p>Visita mi sitio favorito: <a href="https://carbon.now.sh" target="_blank" rel="noopener">Carbon</a></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Columna derecha: Pasatiempos + Cualidades -->
+      <div class="side">
+        <section id="pasatiempos">
+          <h2>Mis pasatiempos</h2>
+          <ul>
+            <li>Programar</li>
+            <li>El ajedrez</li>
+            <li>Dibujar</li>
+            <li>Jugar videojuegos</li>
+          </ul>
+        </section>
+
+        <section id="cualidades">
+          <h2>Mis cualidades mas destacables</h2>
+          <dl>
+            <dt><b>Templanza:</b></dt>
+            <dd>Mantengo el equilibrio y la calma, evitando actuar impulsivamente.</dd><br/>
+            <dt><b>Valentía:</b></dt>
+            <dd>Enfrento mis miedos y desafíos, aun cuando es difícil.</dd><br/>
+            <dt><b>Prudencia:</b></dt>
+            <dd>Tomo decisiones con cuidado, considerando las consecuencias de mis actos.</dd><br/>
+            <dt><b>Curiosidad:</b></dt>
+            <dd>Me gusta investigar y aprender cosas nuevas.</dd><br/>
+            <dt><b>Justicia:</b></dt>
+            <dd>Trato a todos con equidad y respeto, buscando siempre lo correcto.</dd>
+          </dl>
+        </section>
+      </div>
+    </section>
+
+    <!-- ========== LIBROS (CARRUSEL) ========== -->
+    <section id="libros">
+      <h2>Mis libros favoritos</h2>
+
+      <div class="carrusel-horizontal">
+        <article class="tile-card">
+          <figure>
+            <img src="Fotos/salvaje.jpeg" alt="La Llamada de lo Salvaje">
+          </figure>
+          <h3>La Llamada de lo Salvaje</h3>
+          <p>Jack London — Instinto y supervivencia.</p>
+        </article>
+
+        <article class="tile-card">
+          <figure>
+            <img src="Fotos/meditaciones.webp" alt="Meditaciones">
+          </figure>
+          <h3>Meditaciones</h3>
+          <p>Marco Aurelio — Reflexiones estoicas.</p>
+        </article>
+
+        <article class="tile-card">
+          <figure>
+            <img src="Fotos/12reglas.jpeg" alt="12 reglas para vivir">
+          </figure>
+          <h3>12 reglas para vivir</h3>
+          <p>Jordan B. Peterson — Principios de orden.</p>
+        </article>
+
+        <article class="tile-card">
+          <figure>
+            <img src="Fotos/chess.jpg" alt="How to Reassess Your Chess">
+          </figure>
+          <h3>How to Reassess Your Chess</h3>
+          <p>Jeremy Silman — Estrategia en ajedrez.</p>
+        </article>
+
+        <article class="tile-card">
+          <figure>
+            <img src="Fotos/habitos.webp" alt="Hábitos Atómicos">
+          </figure>
+          <h3>Hábitos Atómicos</h3>
+          <p>James Clear — Pequeños cambios, gran impacto.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== PELÍCULAS (CARRUSEL) ========== -->
+    <section id="peliculas">
+      <h2>Mis películas favoritas</h2>
+
+      <div class="carrusel-horizontal">
+        <article class="tile-card">
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/ksNEwaQN53g" title="El recuerdo de Marnie"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>El recuerdo de Marnie</h3>
+          <p>Hiromasa Yonebayashi</p>
+        </article>
+
+        <article class="tile-card">
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/mLsBB-MlNjA" title="La ruta hacia el dorado"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>La ruta hacia el dorado</h3>
+          <p>Bibo Bergeron, Don Paul</p>
+        </article>
+
+        <article class="tile-card">
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/TXuswYJFrDM" title="El viento se levanta"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>El viento se levanta</h3>
+          <p>Hayao Miyazaki</p>
+        </article>
+
+        <article class="tile-card">
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/E9ubxX0PvSo" title="La vida secreta de Walter Mitty"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>La vida secreta de Walter Mitty</h3>
+          <p>Ben Stiller</p>
+        </article>
+
+        <article class="tile-card">
+          <div class="embed">
+            <iframe src="https://www.youtube.com/embed/baSIXG3EFA4" title="La llamada de lo salvaje"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <h3>La llamada de lo salvaje</h3>
+          <p>Chris Sanders</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="canciones">
+      <h2>Mi top canciones favoritas</h2>
+      <table>
+        <caption><strong>Top 5 canciones</strong></caption>
+        <thead>
+          <tr>
+            <th>Canción</th>
+            <th>Género</th>
+            <th>Artista/Grupo</th>
+            <th>Álbum</th>
+            <th>Año</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Live and Learn</td>
+            <td>Rock alternativo</td>
+            <td>Crush 40</td>
+            <td>Sonic Adventure 2 Official Soundtrack</td>
+            <td>2001</td>
+          </tr>
+          <tr>
+            <td>Duvet</td>
+            <td>Post-Britpop</td>
+            <td>Bôa</td>
+            <td>The Race of a Thousand Camels</td>
+            <td>1998</td>
+          </tr>
+          <tr>
+            <td>Elijah</td>
+            <td>Indie folk</td>
+            <td>Matthew and the Atlas</td>
+            <td>Temple</td>
+            <td>2016</td>
+          </tr>
+          <tr>
+            <td>Boogie Wonderland</td>
+            <td>Disco</td>
+            <td>Earth, Wind & Fire</td>
+            <td>I Am</td>
+            <td>1979</td>
+          </tr>
+          <tr>
+            <td>Holocene</td>
+            <td>Indie rock</td>
+            <td>Bon Iver</td>
+            <td>Bon Iver</td>
+            <td>2011</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="multimedia">
+      <h2>Seccion multimedia(video, audio, youtube)</h2>
+
+      <h3>Video corto de Jeremias:</h3>
+      <video width="260" height="340" controls>
+        <source src="Video/video-jeremias.mp4" type="video/mp4">
+        Tu navegador no soporta la etiqueta de video.
+      </video>
+
+      <h3>Audio de mi canción favorita:</h3>
+      <audio controls>
+        <source src="Audio/José González - Stay Alive.mp3" type="Audio/mpeg">
+      </audio>
+
+      <h3>Video de YouTube de mi artista favorito:</h3>
+      <div class="embed">
+        <iframe src="https://www.youtube.com/embed/oZ8lXrqOQvA" title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <hr>
+    <p>© Jeremias Aparicio — Sitio de práctica 2 para la materia de ing web.</p>
+  </footer>
+
+</body>
+</html>
